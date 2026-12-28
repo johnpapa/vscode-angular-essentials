@@ -25,8 +25,7 @@ It is a metadata-first project: the main source of truth is `package.json` (`ext
 
 - Package extension:
   - `npm run package`
-- Publish extension (maintainers):
-  - `npm run publish`
+- Publish extension: Only John publishes: run the [Publish workflow](https://github.com/johnpapa/vscode-angular-essentials/actions/workflows/publish.yml) on `main`, then approve it. It uses Marketplace trusted publishing, so there is no token.
 - Local extension-pack test:
   - Open VS Code in this repo and press `F5` (see `vsc-extension-quickstart.md`)
 
@@ -53,7 +52,7 @@ Validation is packaging-oriented:
 ## CI/CD
 
 This repo does not currently maintain a required CI workflow.
-Release/publish is maintainer-driven via `npm run publish`.
+Only John publishes, with the Publish workflow. Raise the version in `package.json` first.
 
 ## Adding or Removing an Extension from the Pack
 
